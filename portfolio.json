@@ -1,15 +1,15 @@
 {
-  "as_of_date": "2026-12-04",
+  "as_of_date": "2026-12-17",
   "market": "TW",
   "currency": "TWD",
   "summary": {
-    "total_market_value": 158780,
+    "total_market_value": 143915,
     "total_cost": 202433,
-    "unrealized_pnl": -43653,
-    "return_rate": -0.2156,
-    "today_pnl": -4335,
+    "unrealized_pnl": -58518,
+    "return_rate": -0.2891,
+    "today_pnl": 7115,
     "win_rate": 0.0,
-    "cr3": 87.86,
+    "cr3": 87.5,
     "holdings_count": 4
   },
   "holdings": [
@@ -20,16 +20,16 @@
       "sector": "無塵室工程/半導體設備",
       "shares": 75,
       "cost_price": 890.13,
-      "current_price": 608.0,
+      "current_price": 571.0,
       "cost_amount": 66760,
-      "today_pnl": -1200,
-      "market_value": 45600,
-      "pnl": -21160,
-      "return_rate": -0.317,
+      "today_pnl": 2175,
+      "market_value": 42825,
+      "pnl": -23935,
+      "return_rate": -0.3585,
       "stop_loss_price": 801.12,
       "risk_status": "danger",
-      "risk_flag": "🚨 跌破 -10% 硬性停損線 (-31.70%)",
-      "weight": 0.2872
+      "risk_flag": "🚨 跌破 -10% 硬性停損線 (-35.85%)",
+      "weight": 0.2976
     },
     {
       "symbol": "2308",
@@ -38,16 +38,16 @@
       "sector": "AI電源/散熱/綠能",
       "shares": 50,
       "cost_price": 1593.72,
-      "current_price": 1200.0,
+      "current_price": 1035.0,
       "cost_amount": 79686,
-      "today_pnl": -1750,
-      "market_value": 60000,
-      "pnl": -19686,
-      "return_rate": -0.247,
+      "today_pnl": 3200,
+      "market_value": 51750,
+      "pnl": -27936,
+      "return_rate": -0.3506,
       "stop_loss_price": 1434.35,
       "risk_status": "danger",
-      "risk_flag": "🚨 跌破 -10% 硬性停損線 (-24.70%)",
-      "weight": 0.3779
+      "risk_flag": "🚨 跌破 -10% 硬性停損線 (-35.06%)",
+      "weight": 0.3596
     },
     {
       "symbol": "2330",
@@ -56,16 +56,16 @@
       "sector": "晶圓代工龍頭",
       "shares": 15,
       "cost_price": 2401.27,
-      "current_price": 2260.0,
+      "current_price": 2090.0,
       "cost_amount": 36019,
-      "today_pnl": -825,
-      "market_value": 33900,
-      "pnl": -2119,
-      "return_rate": -0.0588,
+      "today_pnl": 1050,
+      "market_value": 31350,
+      "pnl": -4669,
+      "return_rate": -0.1296,
       "stop_loss_price": 2161.14,
-      "risk_status": "healthy",
-      "risk_flag": "持股狀態正常",
-      "weight": 0.2135
+      "risk_status": "warning",
+      "risk_flag": "🚨 跌破 -10% 硬性停損線 (-12.96%)",
+      "weight": 0.2178
     },
     {
       "symbol": "0050",
@@ -74,16 +74,16 @@
       "sector": "市值型ETF",
       "shares": 200,
       "cost_price": 99.84,
-      "current_price": 96.4,
+      "current_price": 89.95,
       "cost_amount": 19968,
-      "today_pnl": -560,
-      "market_value": 19280,
-      "pnl": -688,
-      "return_rate": -0.0345,
+      "today_pnl": 690,
+      "market_value": 17990,
+      "pnl": -1978,
+      "return_rate": -0.0991,
       "stop_loss_price": 89.86,
       "risk_status": "healthy",
       "risk_flag": "持股狀態正常",
-      "weight": 0.1214
+      "weight": 0.125
     }
   ]
 }
